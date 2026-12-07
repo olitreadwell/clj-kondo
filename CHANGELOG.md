@@ -12,8 +12,9 @@ For a list of breaking changes, check [here](#breaking-changes).
 <!-- - [ ] github release (publish the draft manually) -->
 <!-- - [ ] bb script/release-everything.clj -> homebrew, clj-kondo pod, clj-kondo-bb, lein-clj-kondo, post-release bump -->
 
-## Unreleased
+## 2026.12.07
 
+- [#3077](https://github.com/clj-kondo/clj-kondo/issues/3077): fix exponential lint time when fns pass an argument to shared callees.
 - [#3076](https://github.com/clj-kondo/clj-kondo/issues/3076): fix false positive `:unresolved-var` on a bare CLJS namespace alias. E.g. `bar` with `[bug.bar :as bar]` no longer warns as var `bug.bar/bar`.
 - `:unresolved-var`: respect `:config-in-call`. E.g. `{:config-in-call {foo/f {:ignore [:unresolved-var]}}}` no longer reports an unresolved var inside `(foo/f ...)`.
 
